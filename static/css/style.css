@@ -1,0 +1,295 @@
+/* ================================
+   Global
+================================ */
+
+body {
+    background: #f4f7fb;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #1f2937;
+}
+
+/* ================================
+   Hero Section
+================================ */
+
+.hero-section {
+
+    background: linear-gradient(135deg,#0f4c81,#2563eb);
+
+    color: white;
+
+    padding: 60px 20px;
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+    box-shadow: 0 8px 30px rgba(0,0,0,.15);
+
+}
+
+.hero-section h1{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.hero-section p{
+
+    font-size:18px;
+
+    opacity:.95;
+
+}
+
+/* ================================
+   Upload Box
+================================ */
+
+.upload-box{
+
+    border:2px dashed #cbd5e1;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    background:white;
+
+    height:100%;
+
+}
+
+.upload-box:hover{
+
+    border-color:#2563eb;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 8px 20px rgba(37,99,235,.15);
+
+}
+
+.upload-box h5{
+
+    margin-bottom:20px;
+
+}
+
+/* ================================
+   Cards
+================================ */
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+.card-header{
+
+    font-weight:600;
+
+    font-size:18px;
+
+}
+
+/* ================================
+   Candidate Cards
+================================ */
+
+.info-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:10px 0;
+
+    border-bottom:1px solid #e5e7eb;
+
+}
+
+.info-label{
+
+    font-weight:600;
+
+    color:#475569;
+
+}
+
+.info-value{
+
+    color:#111827;
+
+}
+
+/* ================================
+   Skill Badges
+================================ */
+
+.skill-badge{
+
+    display:inline-block;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:8px 15px;
+
+    margin:5px;
+
+    border-radius:25px;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+.skill-badge:hover{
+
+    background:#1d4ed8;
+
+    transform:scale(1.05);
+
+}
+
+/* ================================
+   Validation Badge
+================================ */
+
+.validation-pass{
+
+    color:white;
+
+    background:#16a34a;
+
+    padding:8px 18px;
+
+    border-radius:20px;
+
+    display:inline-block;
+
+    font-weight:600;
+
+}
+
+.validation-fail{
+
+    color:white;
+
+    background:#dc2626;
+
+    padding:8px 18px;
+
+    border-radius:20px;
+
+    display:inline-block;
+
+    font-weight:600;
+
+}
+
+/* ================================
+   Progress List
+================================ */
+
+#progressList{
+
+    list-style:none;
+
+    padding-left:0;
+
+}
+
+#progressList li{
+
+    padding:12px;
+
+    margin-bottom:10px;
+
+    background:#eff6ff;
+
+    border-left:5px solid #2563eb;
+
+    border-radius:8px;
+
+}
+
+/* ================================
+   Confidence Progress
+================================ */
+
+.progress{
+
+    height:25px;
+
+    border-radius:20px;
+
+}
+
+.progress-bar{
+
+    font-weight:600;
+
+}
+
+/* ================================
+   Download Button
+================================ */
+
+#downloadButton{
+
+    min-width:250px;
+
+}
+
+/* ================================
+   Footer Space
+================================ */
+
+footer{
+
+    margin-top:60px;
+
+    text-align:center;
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+/* ================================
+   Responsive
+================================ */
+
+@media(max-width:768px){
+
+.hero-section h1{
+
+font-size:30px;
+
+}
+
+.info-row{
+
+flex-direction:column;
+
+}
+
+}

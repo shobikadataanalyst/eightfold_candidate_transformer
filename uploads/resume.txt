@@ -1,0 +1,25 @@
+Name: John A. Smith
+
+Email: john.smith@gmail.com
+
+Phone: +91 98765 43210
+
+Headline: Senior Backend Engineer
+
+Skills: Java, SpringBoot, Docker, Kubernetes, Microservices
+
+Education:
+B.E. Computer Science and Engineering
+St. Joseph's College of Engineering
+Graduated: 2024
+
+Experience:
+Software Engineer
+ABC Technologies
+5 Years
+
+Location:
+Chennai
+
+GitHub:
+https://github.com/johnsmith

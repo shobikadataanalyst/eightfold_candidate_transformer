@@ -1,0 +1,52 @@
+{
+    "candidate": {
+        "full_name": "John A. Smith",
+        "emails": [
+            "john.smith@gmail.com",
+            "alice.johnson@gmail.com",
+            "robert.w@gmail.com"
+        ],
+        "phones": [
+            "+919876543210",
+            "+918888888888",
+            "+917777777777"
+        ],
+        "headline": "Senior Backend Engineer",
+        "location": "Chennai",
+        "github": "https://github.com/johnsmith",
+        "linkedin": null,
+        "portfolio": null,
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "Docker",
+            "Kubernetes",
+            "Microservices",
+            "AWS",
+            "Git",
+            "CI/CD"
+        ],
+        "education": [
+            {
+                "institution": "St. Joseph's College of Engineering",
+                "degree": "B.E. Computer Science and Engineering",
+                "field": null,
+                "end_year": 2024
+            }
+        ],
+        "experience": [
+            {
+                "company": "ABC Technologies",
+                "title": "Software Engineer",
+                "start": null,
+                "end": null,
+                "summary": "5 Years"
+            }
+        ],
+        "overall_confidence": 1.0
+    },
+    "validation": {
+        "valid": true,
+        "errors": []
+    }
+}

@@ -1,0 +1,4 @@
+candidate_id,full_name,email,phone,headline,skills
+1001,John Smith,john.smith@gmail.com,+919876543210,Senior Software Engineer,"Java,Spring Boot,Docker"
+1002,Alice Johnson,alice.johnson@gmail.com,+918888888888,Backend Developer,"Python,Django,AWS"
+1003,Robert Williams,robert.w@gmail.com,+917777777777,Cloud Engineer,"AWS,Kubernetes,Docker"

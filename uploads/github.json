@@ -1,0 +1,19 @@
+{
+    "name": "John Smith",
+    "email": "john.smith@gmail.com",
+    "headline": "Backend Engineer",
+    "profile_url": "https://github.com/johnsmith",
+    "skills": [
+        "Java",
+        "Docker",
+        "AWS",
+        "Kubernetes",
+        "Git",
+        "CI/CD"
+    ],
+    "repositories": [
+        "candidate-transformer",
+        "springboot-rest-api",
+        "docker-kubernetes-demo"
+    ]
+}

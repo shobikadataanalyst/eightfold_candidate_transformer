@@ -1,0 +1,10 @@
+# ======================================================
+# Multi-Source Candidate Data Transformer
+# Requirements
+# ======================================================
+
+# This project uses only Python's Standard Library.
+# No external packages are required.
+
+# Python Version
+python>=3.10
